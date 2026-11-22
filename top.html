@@ -62,6 +62,10 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         /* SEO用隠し見出し */
         .sr-only {
             position: absolute;
@@ -88,11 +92,12 @@
         /* headerのスタイル */
         header {
             text-align: center;
-            padding: 130px 20px;
+            padding: 120px 20px 100px;
             background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/3.jpg');
             background-size: cover;
             background-position: center;
         }
+
         /* ロゴ画像のスタイル */
         .logo-img {
             max-width: 320px;
@@ -105,6 +110,37 @@
         }
         .logo-img:hover {
             transform: translateY(-5px) rotate(1deg);
+        }
+
+        /* ★ ロゴ下の生徒募集中一言ピル（ストロベリー×ミルクティー） ★ */
+        .header-recruit-wrap {
+            margin-top: 28px;
+        }
+        .header-recruit-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(145deg, #ef84a7 0%, #d66589 100%);
+            color: #fffdf9;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: bold;
+            padding: 10px 30px;
+            border-radius: 999px;
+            border: 2.5px solid #fffdf9;
+            outline: 3px solid rgba(197, 168, 128, 0.55);
+            box-shadow: 0 8px 20px rgba(184, 92, 122, 0.3);
+            letter-spacing: 0.12em;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+        }
+        .header-recruit-pill:hover {
+            transform: translateY(-3px) scale(1.03);
+            background: linear-gradient(145deg, #f492b2 0%, #de7194 100%);
+            box-shadow: 0 12px 24px rgba(184, 92, 122, 0.4);
+        }
+        .header-recruit-pill i {
+            color: #fff2a6;
+            font-size: 1rem;
         }
 
         section { padding: 100px 20px; width: 100%; box-sizing: border-box; background-attachment: fixed; background-position: center; background-size: cover; min-height: 60vh; display: flex; align-items: center; justify-content: center; }
@@ -272,7 +308,12 @@
 
         /* スマホで見たときのレイアウト崩れを防ぐ調整 */
         @media (max-width: 600px) {
+            header { padding: 95px 16px 80px; }
             .logo-img { max-width: 250px; }
+            .header-recruit-pill {
+                font-size: 1rem;
+                padding: 8px 24px;
+            }
             section { padding: 50px 15px; background-attachment: scroll; }
             .card { padding: 25px 18px; border-radius: 20px; }
             .fixed-contact-btn { width: 50px; height: 50px; font-size: 1.2rem; }
@@ -369,6 +410,13 @@
         </div>
         <p style="font-size: 1.2rem; margin-top: 20px;">福岡市西区・愛宕の、アットホームなピアノ教室</p>
         <p style="color: #c5a880;">はじめての音あそびから、大人の方の憧れの1曲まで。</p>
+
+        <!-- ロゴ下の生徒募集中（一言のみ） -->
+        <div class="header-recruit-wrap">
+            <a href="#lesson" class="header-recruit-pill">
+                <i class="fa-solid fa-sparkles"></i> ただいま生徒募集中♪
+            </a>
+        </div>
     </header>
 
     <!-- 教室について・特長（3つに集約） -->
