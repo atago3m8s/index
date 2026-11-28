@@ -29,8 +29,9 @@
     color: #6b5d56;
     background: #fffdfb;
     padding: 12px 22px;
-    border-radius: 14px;
-    box-shadow: 0 4px 12px rgba(107, 93, 86, 0.06);
+    border-radius: 0;
+    border: 1px solid #e5d7dd;
+    box-shadow: 0 8px 20px rgba(107, 93, 86, 0.06);
     text-align: center;
     line-height: 1.6;
   }
@@ -52,7 +53,7 @@
   .business-card {
     width: 91mm;
     height: 55mm;
-    border-radius: 3.5mm;
+    border-radius: 0;
     box-shadow: 0 8px 20px rgba(107, 93, 86, 0.1);
     position: relative;
     overflow: hidden;
@@ -65,8 +66,8 @@
     width: 100%;
     height: 100%;
     border: 0.35mm dashed #dfc2ce;
-    border-radius: 2.5mm;
-    padding: 2.8mm 4mm;
+    border-radius: 0;
+    padding: 2.6mm 3.8mm;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -145,7 +146,7 @@
   .front-tags span {
     background: #fffdfb;
     padding: 0.5mm 2.2mm;
-    border-radius: 999px;
+    border-radius: 0;
     border: 0.25mm solid #ead8df;
     white-space: nowrap;
   }
@@ -160,118 +161,116 @@
   }
   .card-back .card-inner {
     border-color: #e4cfc0;
-    padding-top: 2.2mm;
-    padding-bottom: 5.2mm;
+    padding-top: 1.6mm;
+    padding-bottom: 8.4mm;
   }
 
   .trial-ribbon {
     background: #fdf7f9;
     border: 0.35mm solid #e4c1d0;
-    border-radius: 999px;
-    padding: 1.1mm 3mm;
+    border-radius: 0;
+    padding: 0.8mm 3mm;
     text-align: center;
     position: relative;
   }
   .trial-ribbon-title {
-    font-size: 8.2pt;
+    font-size: 7.9pt;
     font-weight: bold;
     color: #b87993;
-    line-height: 1.2;
+    line-height: 1.18;
   }
   .trial-ribbon-sub {
-    font-size: 6pt;
+    font-size: 5.7pt;
     color: #8c7c74;
-    margin-top: 0.2mm;
+    margin-top: 0.15mm;
   }
 
   .back-desc {
-    font-size: 6.5pt;
-    line-height: 1.42;
+    font-size: 6.2pt;
+    line-height: 1.32;
     color: #6b5d56;
     text-align: center;
-    margin: 0.6mm 0;
+    margin: 0.1mm 0;
   }
   .back-desc span {
     background: #f9eff3;
     padding: 0 1mm;
-    border-radius: 2px;
+    border-radius: 0;
   }
 
   .qr-section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 2.4mm;
+    gap: 2.2mm;
   }
   .qr-item {
     flex: 1;
     display: flex;
     align-items: center;
-    gap: 1.8mm;
+    gap: 1.6mm;
     background: #fffdfb;
-    padding: 1.2mm 1.8mm;
-    border-radius: 2.2mm;
+    padding: 0.9mm 1.5mm;
+    border-radius: 0;
     border: 0.28mm solid #ede2d9;
   }
   .qr-item img {
-    width: 13mm;
-    height: 13mm;
+    width: 11.6mm;
+    height: 11.6mm;
     display: block;
-    border-radius: 1mm;
+    border-radius: 0;
     flex-shrink: 0;
   }
   .qr-text {
-    font-size: 5.9pt;
-    line-height: 1.3;
+    font-size: 5.6pt;
+    line-height: 1.24;
     color: #74655d;
   }
   .qr-text strong {
     display: block;
-    font-size: 6.7pt;
-    margin-bottom: 0.2mm;
+    font-size: 6.4pt;
+    margin-bottom: 0.15mm;
   }
   .qr-hp strong { color: #b87993; }
   .qr-line strong { color: #6e8f7b; }
 
-  /* 鍵盤ラインすぐ上の目立たない住所表記 */
+  /* 長くなった鍵盤ラインすぐ上の住所表記 */
   .back-address {
     position: absolute;
-    bottom: 3.1mm;
-    right: 4.5mm;
+    bottom: 6.2mm;
+    right: 3.8mm;
     font-family: 'Zen Maru Gothic', sans-serif;
-    font-size: 4.8pt;
+    font-size: 4.5pt;
     letter-spacing: 0.04em;
-    color: #a89991;
+    color: #9e8f87;
     z-index: 3;
     pointer-events: none;
   }
 
-  /* 裏面一番下のピアノ鍵盤ライン（1白鍵=2mm, 1オクターブ=14mm, 黒鍵幅=0.95mm） */
+  /* 裏面一番下のピアノ鍵盤ライン（高さ5.5mm・黒鍵3mm・白鍵2mm・1オクターブ14mm・黒鍵幅0.95mm） */
   .piano-border {
     position: absolute;
     bottom: 0;
     left: 0;
     right: 0;
-    height: 2.6mm;
+    height: 5.5mm;
     background:
-      /* 1オクターブ（14mm）内の黒鍵5つ：ド#(1.525-2.475), レ#(3.525-4.475), ファ#(7.525-8.475), ソ#(9.525-10.475), ラ#(11.525-12.475) */
       linear-gradient(to right,
-        transparent 0mm,      transparent 1.525mm,  #8c7b73 1.525mm,  #8c7b73 2.475mm,
-        transparent 2.475mm,  transparent 3.525mm,  #8c7b73 3.525mm,  #8c7b73 4.475mm,
-        transparent 4.475mm,  transparent 7.525mm,  #8c7b73 7.525mm,  #8c7b73 8.475mm,
-        transparent 8.475mm,  transparent 9.525mm,  #8c7b73 9.525mm,  #8c7b73 10.475mm,
-        transparent 10.475mm, transparent 11.525mm, #8c7b73 11.525mm, #8c7b73 12.475mm,
+        transparent 0mm,      transparent 1.525mm,  #6e5e56 1.525mm,  #6e5e56 2.475mm,
+        transparent 2.475mm,  transparent 3.525mm,  #6e5e56 3.525mm,  #6e5e56 4.475mm,
+        transparent 4.475mm,  transparent 7.525mm,  #6e5e56 7.525mm,  #6e5e56 8.475mm,
+        transparent 8.475mm,  transparent 9.525mm,  #6e5e56 9.525mm,  #6e5e56 10.475mm,
+        transparent 10.475mm, transparent 11.525mm, #6e5e56 11.525mm, #6e5e56 12.475mm,
         transparent 12.475mm, transparent 14mm
-      ) left top / 14mm 1.45mm repeat-x,
-      /* 白鍵の区切り線（2mmごと） */
+      ) left top / 14mm 3mm repeat-x,
       repeating-linear-gradient(
         90deg,
         #fffdfb 0mm,
-        #fffdfb 1.84mm,
-        #dfd1d7 1.84mm,
-        #dfd1d7 2mm
+        #fffdfb 1.82mm,
+        #cbb8c1 1.82mm,
+        #cbb8c1 2mm
       );
-    border-top: 0.2mm solid #dfd1d7;
+    border-top: 0.25mm solid #cbb8c1;
     z-index: 3;
   }
 

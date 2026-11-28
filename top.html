@@ -6,9 +6,9 @@
         <!-- SEO対策：検索用タイトル -->
         <title>福岡市西区愛宕のピアノ教室｜どれみpon! 音楽教室（グランドピアノ完備）</title>
     
-        <!-- SEO対策：検索結果に表示される説明文（約120文字） -->
-        <meta name="description" content="福岡市西区愛宕にあるアットホームな個人ピアノ教室「どれみpon! 音楽教室」。音大卒・カワイ指導経験・リトミック資格を持つ講師がグランドピアノで丁寧に指導。幼児から大人・初心者まで大歓迎！駐車場完備・体験レッスン実施中。">
-        <meta name="keywords" content="福岡市西区,愛宕,ピアノ教室,子供ピアノ,リトミック,グランドピアノ,個人レッスン,どれみpon">
+        <!-- SEO対策：検索結果に表示される説明文 -->
+        <meta name="description" content="福岡市西区愛宕にあるアットホームな個人ピアノ教室「どれみpon! 音楽教室」。愛宕小学校・愛宕浜小学校・愛宕浜幼稚園・室見駅・姪浜駅周辺からも通いやすく、音大卒・カワイ指導経験・リトミック資格を持つ講師がグランドピアノで丁寧に指導。幼児から大人・初心者まで大歓迎！駐車場完備・体験レッスン実施中。">
+        <meta name="keywords" content="福岡市西区,愛宕,愛宕浜,室見,姪浜,百道浜,愛宕小学校,愛宕浜小学校,室見小学校,姪浜小学校,愛宕浜幼稚園,室見駅,姪浜駅,ピアノ教室,子供ピアノ,リトミック,グランドピアノ,個人レッスン,どれみpon">
     
         <!-- OGPタグ（LINEやSNSでURLを送信した時の表示設定） -->
         <meta property="og:title" content="福岡市西区愛宕のピアノ教室｜どれみpon! 音楽教室">
@@ -43,7 +43,7 @@
             "addressRegion": "福岡県",
             "streetAddress": "愛宕"
           },
-          "description": "福岡市西区愛宕の個人ピアノ教室。幼児のリトミックから大人までグランドピアノで丁寧指導。",
+          "description": "福岡市西区愛宕の個人ピアノ教室。愛宕小学校・愛宕浜小学校・愛宕浜幼稚園・室見駅・姪浜駅など周辺エリアからも通いやすく、幼児のリトミックから大人までグランドピアノで丁寧指導。",
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "ピアノレッスンコース",
@@ -112,6 +112,23 @@
             transform: translateY(-5px) rotate(1deg);
         }
 
+        /* TOPキャッチコピー */
+        .hero-main-copy {
+            font-size: 1.45rem;
+            font-weight: bold;
+            color: #4a3f3a;
+            margin-top: 22px;
+            margin-bottom: 8px;
+            line-height: 1.6;
+            letter-spacing: 0.08em;
+        }
+        .hero-sub-copy {
+            font-size: 1.1rem;
+            color: #9e8268;
+            margin: 0;
+            line-height: 1.7;
+        }
+
         /* ★ ロゴ下の生徒募集中一言ピル（ストロベリー×ミルクティー） ★ */
         .header-recruit-wrap {
             margin-top: 28px;
@@ -150,6 +167,7 @@
         #lesson { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/3.jpg'); }
         #rules { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/2.jpg'); }
         #teacher { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/1.jpg'); }
+        #faq { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/3.jpg'); }
         #access { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/2.jpg'); }
         #contact { background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('images/3.jpg'); }
 
@@ -218,6 +236,70 @@
             margin-right: 15px;
             width: 20px;
             text-align: center;
+        }
+
+        /* よくあるご質問（Q&A）スタイル */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .faq-item {
+            background: #fff;
+            border: 1.5px solid #f2dce6;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(230, 160, 192, 0.08);
+        }
+        .faq-item summary {
+            list-style: none;
+            padding: 16px 22px;
+            font-size: 1.02rem;
+            font-weight: bold;
+            color: #4a3f3a;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            line-height: 1.6;
+        }
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-q-label {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: #e6a0c0;
+            color: #fff;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+            margin-right: 10px;
+        }
+        .faq-question-text {
+            display: flex;
+            align-items: center;
+        }
+        .faq-item summary::after {
+            content: "＋";
+            color: #d47a9e;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+            transition: transform 0.25s ease;
+        }
+        .faq-item[open] summary::after {
+            content: "－";
+        }
+        .faq-answer {
+            padding: 14px 22px 18px 22px;
+            font-size: 0.94rem;
+            color: #555;
+            line-height: 1.85;
+            border-top: 1px dashed #f2e4ea;
         }
 
         /* 料金表の基本設定 */
@@ -310,6 +392,8 @@
         @media (max-width: 600px) {
             header { padding: 95px 16px 80px; }
             .logo-img { max-width: 250px; }
+            .hero-main-copy { font-size: 1.18rem; margin-top: 18px; }
+            .hero-sub-copy { font-size: 0.95rem; }
             .header-recruit-pill {
                 font-size: 1rem;
                 padding: 8px 24px;
@@ -327,6 +411,16 @@
             .feature-item i { font-size: 1.5rem; margin-bottom: 8px; display: block; text-align: center; }
             .feature-item h3 { font-size: 1.05rem; margin-bottom: 8px; text-align: center; }
             .feature-item p { text-align: left; font-size: 0.9rem; line-height: 1.7; }
+
+            /* Q&Aセクションのスマホ最適化 */
+            .faq-item summary {
+                padding: 14px 16px;
+                font-size: 0.95rem;
+            }
+            .faq-answer {
+                padding: 12px 16px 16px;
+                font-size: 0.88rem;
+            }
 
             /* 料金表のスマホ最適化 */
             .price-table thead, .price-table th { display: none; }
@@ -402,19 +496,19 @@
     
     <header>
         <!-- ロゴ画像を使用 -->
-        <h1><img src="images/logo_top.png" alt="福岡市西区愛宕のピアノ教室 どれみpon! 音楽教室のロゴ" class="logo-img"></h1>
+        <h2><img src="images/logo_top.png" alt="福岡市西区愛宕のピアノ教室 どれみpon! 音楽教室のロゴ" class="logo-img"></h2>
         <div class="header-icons">
             <i class="fa-solid fa-music"></i>
             <i class="fa-solid fa-piano"></i>
             <i class="fa-solid fa-music"></i>
         </div>
-        <p style="font-size: 1.2rem; margin-top: 20px;">福岡市西区・愛宕の、アットホームなピアノ教室</p>
-        <p style="color: #c5a880;">はじめての音あそびから、大人の方の憧れの1曲まで。</p>
+        <p class="hero-main-copy">音楽って楽しい！を一緒に見つけよう♪</p>
+        <p class="hero-sub-copy">幼児から大人まで、一人ひとりに寄り添うピアノ教室</p>
 
         <!-- ロゴ下の生徒募集中（一言のみ） -->
         <div class="header-recruit-wrap">
             <a href="#lesson" class="header-recruit-pill">
-                <i class="fa-solid fa-sparkles"></i> ただいま生徒募集中♪
+                <i class="fa-solid fa-sparkles"></i> 体験レッスン受付中♪
             </a>
         </div>
     </header>
@@ -532,6 +626,70 @@
                     音楽を通して、「感じること」「表現すること」を大切にしています。<br>
                     一人ひとりが自分らしく音楽を楽しみ、音楽が一生そばにあるものになってくれたら嬉しいです♪
                 </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- よくあるご質問セクション -->
+    <section id="faq">
+        <div class="container">
+            <h2><i class="fa-solid fa-circle-question"></i> よくあるご質問</h2>
+            <div class="card">
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>何歳から通えますか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            3歳ごろの幼児さんから大人の方（女性限定）まで幅広くお通いいただけます。リトミック上級資格を活かし、小さなお子様にはリズム遊びや音あそびを取り入れながら、楽しく音楽に親しめるレッスンを行っています。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>自宅にピアノがなくても始められますか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            はい、大丈夫です！最初はご自宅に楽器がなくても始められます。お通いいただく中で楽器のご準備を考えられる際は、電子ピアノやアップライトピアノなど、ご家庭の環境やご予算に合わせた選び方もご相談いただけます。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>まったくの初心者・楽譜が読めなくても大丈夫ですか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            もちろんです。初めてピアノに触れるお子様や、楽譜を読むのが初めての方も、一人ひとりのペースに合わせて基礎から丁寧に進めますのでご安心ください。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>体験レッスンではどんなことをしますか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            約30分の時間の中で、教室の雰囲気やグランドピアノの音色に触れていただきながら、簡単なリズム遊びや鍵盤体験を行います。お悩みや目標のお話もお伺いしますので、お気軽にお越しください（体験料1,000円／ご入会時に翌月のお月謝よりキャッシュバックいたします）。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>急な体調不良や予定でお休みする場合、振替レッスンはありますか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            はい、事前にご連絡いただいた場合は、できる限り別の日時で振替レッスンを調整いたします。お子様の急な発熱や学校行事の際も、LINEからお気軽にご相談ください。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span class="faq-question-text"><span class="faq-q-label">Q</span>車で通うことはできますか？</span>
+                        </summary>
+                        <div class="faq-answer">
+                            はい、教室に1台分の駐車スペースがございますので、お車でも安心してお越しいただけます。詳しい場所や駐車位置は、体験レッスンお申し込み時にLINEにてご案内いたします。
+                        </div>
+                    </details>
+                </div>
             </div>
         </div>
     </section>
