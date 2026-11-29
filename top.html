@@ -9,6 +9,9 @@
         <!-- SEO対策：検索結果に表示される説明文 -->
         <meta name="description" content="福岡市西区愛宕にあるアットホームな個人ピアノ教室「どれみpon! 音楽教室」。愛宕小学校・愛宕浜小学校・愛宕浜幼稚園・室見駅・姪浜駅周辺からも通いやすく、音大卒・カワイ指導経験・リトミック資格を持つ講師がグランドピアノで丁寧に指導。幼児から大人・初心者まで大歓迎！駐車場完備・体験レッスン実施中。">
         <meta name="keywords" content="福岡市西区,愛宕,愛宕浜,室見,姪浜,百道浜,愛宕小学校,愛宕浜小学校,室見小学校,姪浜小学校,愛宕浜幼稚園,室見駅,姪浜駅,ピアノ教室,子供ピアノ,リトミック,グランドピアノ,個人レッスン,どれみpon">
+
+        <!-- 正規URL（評価の分散防止） -->
+        <link rel="canonical" href="https://atago3m8s.github.io/index/top">
     
         <!-- OGPタグ（LINEやSNSでURLを送信した時の表示設定） -->
         <meta property="og:title" content="福岡市西区愛宕のピアノ教室｜どれみpon! 音楽教室">
@@ -66,18 +69,6 @@
             scroll-behavior: smooth;
         }
 
-        /* SEO用隠し見出し */
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0,0,0,0);
-            border: 0;
-        }
-
         /* 全体を可愛らしい「Yomogi」に設定 */
         body { 
             font-family: 'Yomogi', cursive, sans-serif; 
@@ -98,6 +89,12 @@
             background-position: center;
         }
 
+        /* ヘッダーロゴ枠 */
+        .header-logo {
+            margin: 0;
+            line-height: 1;
+        }
+
         /* ロゴ画像のスタイル */
         .logo-img {
             max-width: 320px;
@@ -112,7 +109,7 @@
             transform: translateY(-5px) rotate(1deg);
         }
 
-        /* TOPキャッチコピー */
+        /* TOPキャッチコピー（h1） */
         .hero-main-copy {
             font-size: 1.45rem;
             font-weight: bold;
@@ -483,9 +480,6 @@
     </style>
 </head>
 <body>
-    <!-- 検索エンジン用の隠しh1タグ -->
-    <h1 class="sr-only">福岡市西区愛宕のピアノ教室｜どれみpon! 音楽教室</h1>
-
     <!-- 右上の固定LINEボタン -->
     <div class="fixed-line-wrap">
         <a href="https://lin.ee/zQcNZQx" class="fixed-contact-btn" title="LINE公式アカウントで問い合わせ">
@@ -496,14 +490,15 @@
     
     <header>
         <!-- ロゴ画像を使用 -->
-        <h2><img src="images/logo_top.png" alt="福岡市西区愛宕のピアノ教室 どれみpon! 音楽教室のロゴ" class="logo-img"></h2>
+        <div class="header-logo"><img src="images/logo_top.png" alt="福岡市西区愛宕のピアノ教室 どれみpon! 音楽教室のロゴ" class="logo-img"></div>
         <div class="header-icons">
             <i class="fa-solid fa-music"></i>
             <i class="fa-solid fa-piano"></i>
             <i class="fa-solid fa-music"></i>
         </div>
-        <p class="hero-main-copy">音楽って楽しい！を一緒に見つけよう♪</p>
-        <p class="hero-sub-copy">幼児から大人まで、一人ひとりに寄り添うピアノ教室</p>
+        <h1 class="hero-main-copy">音楽って楽しい！を一緒に見つけよう♪</h1>
+        <p class="hero-sub-copy">幼児から大人まで、一人ひとりに寄り添う</p>
+        <p class="hero-sub-copy">福岡市西区愛宕のピアノ教室</p>
 
         <!-- ロゴ下の生徒募集中（一言のみ） -->
         <div class="header-recruit-wrap">
